@@ -1,7 +1,7 @@
 package com.carsales.entity;
 import jakarta.persistence.*;
 @Entity
-public class Car {
+assa public class Car {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
