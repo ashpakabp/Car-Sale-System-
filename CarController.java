@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.*;
 import com.carsales.entity.Car;
 import com.carsales.service.CarService;
 @Controller
-assa public class CarController {
+public class CarController {
 
     @Autowired
     private CarService service;
